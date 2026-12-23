@@ -18,6 +18,7 @@ Installs windows_exporter (Prometheus exporter for Windows) from its MSI, downlo
 Compares the installed version and the options of the `windows_exporter` service with the variables and, only when they differ, gets the MSI, checks its SHA256 and installs it. The MSI creates the service and a firewall rule for the port.
 
 ## Requirements
+
 - Collection `ansible.windows`
 
 ## Supported platforms
@@ -68,7 +69,7 @@ Internal variables (`vars/main.yml`): comparison of the installed version and op
 
 ## Generated files layout
 
-```
+```text
 C:\Program Files\windows_exporter\windows_exporter.exe
 
 ```
